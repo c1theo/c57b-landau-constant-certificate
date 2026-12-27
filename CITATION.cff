@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this certificate or verifier suite, please cite it as below."
+title: "Dual-Verified Exact Rational Certificate for Landau's Constant (C_57b): L >= 263/500 = 0.5260"
+type: software
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+date-released: "2026-12-27"
+license: "MIT"
+repository-code: "https://github.com/c1theo/c57b-landau-constant-certificate"
+keywords:
+  - "Landau constant"
+  - "complex analysis"
+  - "hyperbolic metric"
+  - "computer-assisted proof"
+  - "interval arithmetic"
+  - "exact rational certificate"
